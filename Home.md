@@ -102,8 +102,7 @@ Esta seção tem por objetivo documentar o projeto referente ao Projeto de Concl
 
 | Ator    | Descrição                                                                                                                                                                                                                                                            |
 | ------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Vítima  | Pessoas, em especial mulheres (cis e trans) e travestis, que sofrem, já sofreram ou tenham medo de sofrer abusos sexuais. Buscam, através do aplicativo forma de se sentir um pouco mais seguras, pois possuem um canal de comunicação fácil e rápido com a polícia. |
-| Polícia | Entidade de segurança pública com acesso direto às chamas de solicitação de socorro, identificação das vítimas e sua localização para que seja possível prestar socorro mais rapidamente.                                                                            |
+| Usuário  | Pessoas que possuem dificuldade no gerenciamento de suas senhas. O aplicativo leva ao usuário todo o gerenciamento da senhas dos aplicativos cadastrado, levando ao usuário segurança, acesso rápido e prático.  |                                                                        
 
 ### 5.2 REQUISITOS FUNCIONAIS
 
