@@ -150,30 +150,23 @@ Esta seção tem por objetivo documentar o projeto referente ao Projeto de Concl
 
 **Nesta seção, estão especificados os requisitos não funcionais ou atributos de qualidade que não estão diretamente relacionados à funcionalidade de um sistema.**
 
-| [RNF01] O sistema só funciona com o uso de internet; |     |           |     |            |     |           |
+### 5.3 REQUISITOS NÃO FUNCIONAIS
+
+**Nesta seção, estão especificados os requisitos não funcionais ou atributos de qualidade que não estão diretamente relacionados à funcionalidade de um sistema.**
+
+| [RNF01] O sistema deve permitir a autenticação dos usúarios; |     |           |     |            |     |           |
 | ---------------------------------------------------- | --- | --------- | --- | ---------- | --- | --------- |
 | Prioridade:                                          |     | Essencial |     | Importante |     | Desejável |
-| Casos de uso associados:                             |     |           |     |            |     |           |
 
-| [RNF02] O sistema deve possuir um tutorial guiado para a vítima durante a inicialização do aplicativo; |     |           |     |            |     |           |
+| [RNF02] O sistema deve enviar uma mensagem com a confirmação que foi cadastrado uma nova senha de um app; |     |           |     |            |     |           |
 | ------------------------------------------------------------------------------------------------------ | --- | --------- | --- | ---------- | --- | --------- |
 | Prioridade:                                                                                            |     | Essencial |     | Importante |     | Desejável |
-| Casos de uso associados:                                                                               |     |           |     |            |     |           |
 
-| [RNF03] O sistema deve enviar uma mensagem de texto para confirmação de cadastro; |                                                                                  |           |     |            |     |           |
+
+| [RNF03] O sistema deve esconder a senha do app até que seja selecionado pelo usúario; |                                                                                  |           |     |            |     |           |
 | --------------------------------------------------------------------------------- | -------------------------------------------------------------------------------- | --------- | --- | ---------- | --- | --------- |
 | Prioridade:                                                                       |                                                                                  | Essencial |     | Importante |     | Desejável |
-| Casos de uso associados:                                                          | RF04 - O sistema deve enviar uma mensagem de texto para confirmação de cadastro; |           |     |            |     |           |
 
-| [RNF04] O sistema deve permitir o acesso da localização da vítima; |                                                                          |           |     |            |     |           |
-| ------------------------------------------------------------------ | ------------------------------------------------------------------------ | --------- | --- | ---------- | --- | --------- |
-| Prioridade:                                                        |                                                                          | Essencial |     | Importante |     | Desejável |
-| Casos de uso associados:                                           | RF07 - O sistema deve permitir a identificação da localização da vítima; |           |     |            |     |           |
-
-| [RNF05] O sistema deve possuir uma API; |                                                                                       |           |     |            |     |           |
-| --------------------------------------- | ------------------------------------------------------------------------------------- | --------- | --- | ---------- | --- | --------- |
-| Prioridade:                             |                                                                                       | Essencial |     | Importante |     | Desejável |
-| Casos de uso associados:                | RF08 - O sistema deve permitir que a polícia acesso os dados de cadastro das vítimas; |           |     |            |     |           |
 
 ### 6.4 REGRAS DE NEGÓCIO
 
