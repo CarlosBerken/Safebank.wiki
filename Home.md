@@ -30,8 +30,6 @@ Esta seção tem por objetivo documentar o projeto referente ao Projeto de Concl
 
   Esta seção apresenta o Business Model Canvas, mais conhecido como Canvas, uma ferramenta de planejamento estratégico formatada em nove blocos, que permite desenvolver, discutir e visualizar o modelo de negócio relacionado ao projeto proposto. Neste sentido, são apresentadas algumas sugestões de operação e geração de valor do negócio ao mercado, e de mapeamento de possíveis fluxos e processos.
 
-link figma
-
 ![](https://github.com/CarlosBerken/Safebank/blob/main/images/Canvas.png)
 
 ### 1.3 Visão Geral da Solução
@@ -50,12 +48,13 @@ link figma
 - Desenvolvimento do Termo de Abertura do Projeto
 - EAP
 - Projeto conceitual, MER
-- Definição dos Frameworks: Mobile: React Native + JavaScript e MongoDB, Web: Html+CSS, JavaScript e MongoDB
 - Identidade Visual: Definição da UI e padrões desejados para UX
-- Criação dos Wireframes, planta baixa e protótipo final.
+- Definição dos Frameworks: Mobile: React Native + TypeScript e MongoDB, Web: Html+CSS, TypeScript e MongoDB
+- Criação dos Diagramas de baixa e alta fidelidade.
 ### 2.3 Codificação das aplicações
 - Codificação do ambiente Mobile
 - Codificação do ambiente WEB
+- Codificação do ambiente Desktop
 ### 2.4 Lançamento da versão Alfa
 ### 2.5 Testagem
 ### 2.6 Lançamento da Versão Beta
@@ -63,8 +62,6 @@ link figma
 ### 2.8 Lançamento da versão Final (1.0)
 ### 2.9 Implantação:
 - Manuais do sistema
-- Importação dos dados
-- Treinamento dos usuários
 
 ## 3. ESTRUTURA ANALÍTICA DO PROJETO
 
@@ -205,41 +202,16 @@ link figma
 | Prioridade:                                                                              |                                                                                       | Essencial |     | Importante |     | Desejável |
 | Casos de uso associados:                                                                 | [RF08] O sistema deve permitir que a polícia acesso os dados de cadastro das vítimas; |           |     |            |     |           |
 
-### 6.5 MENSSAGEM DO SISTEMA
-
-**Esta seção apresenta as mensagens do sistema que definem os diálogos utilizados na interface com o usuário e que podem estar associados a uma ou mais regras de negócio ou casos de uso.**
-
-| Mensagem | Descrição                                                                       | Tipo        |
-| -------- | ------------------------------------------------------------------------------- | ----------- |
-| [MSG01]  | Seu cadastro foi concluído com sucesso!                                         | Confirmação |
-| [MSG02]  | Senha invalida.                                                                 | Erro        |
-| [MSG03]  | Senha deve possuir 8 dígitos.                                                   | Alerta      |
-| [MSG04]  | Foi encaminhado o e-mail de confirmação para seu o endereço de e-mail informado | Informação  |
-
-### 6.5 REQUISITOS ADIADOS
-
-**Essa seção descreve as necessidades que, a princípio, seriam da competência da aplicação, mas que não serão implementadas, registrando-se o motivo pela qual elas não serão contempladas.**
-
-A proposta do projeto é criar, além do aplicativo um site e um blog que busca, entre outras funcionalidades, orientar as pessoas sobre assédio sexual. O blog trará relatos de vítimas, matérias de psicólogos sobre o assunto e outras notícias com objetivo de informar e encorajar vítimas de violência sexual. Por se tratar de um projeto extenso, inicialmente será desenvolvido apenas o aplicativo já que é o foco principal do projeto, além do fato de que este poderá salvar vidas.
-Outra funcionalidade que será postergada devido ao tempo e prioridade é o “Period (controle de ciclo menstrual)”. Essa função foi pensada com objetivo de mascarar a real função do aplicativo, pois muitas mulheres são vítimas dos próprios parceiros e não se sentem seguras em pedir ajuda. Dessa forma as mulheres podem ter um aplicativo e sentir-se protegida em tê-lo no celular.
-
-## 7. DIAGRAMA DE CASO DE USO
+## 6. DIAGRAMA DE CASO DE USO
 
 **Essa seção apresenta todos os requisitos funcionais da aplicação, especificados como casos de uso.**
 
 ![](https://github.com/LucasAguiarr/elas-expo/blob/main/src/assets/images/diagrama_uso.png)
 
-## 8. DIAGRAMA DE ENTIDADE E RELACIONAMENTO
-
-Essa seção apresenta o diagrama de classes relacionado ao cenário da aplicação, descrevendo a estrutura estática do sistema.
-
-![](https://github.com/LucasAguiarr/elas-expo/blob/main/src/assets/images/diagrama_classe.png)
-
-## REFERÊNCIAS
+## 7 REFERÊNCIAS
 
 _Material de apoio das aulas_
 
 [DevMidia](https://www.devmedia.com.br/atividades-basicas-ao-processo-de-desenvolvimento-de-software/5413)
 
 [Crianca.mppr](http://crianca.mppr.mp.br/2020/03/233/ESTATISTICAS-Estupro-bate-recorde-e-maioria-das-vitimas-sao-meninas-de-ate-13-anos.html#:~:text=Foram%2066%20mil%20v%C3%ADtimas%20de,meninas%20de%20at%C3%A9%2013%20anos.)
-
