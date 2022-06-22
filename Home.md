@@ -192,7 +192,7 @@ Esta seção tem por objetivo documentar o projeto referente ao Projeto de Concl
 
 **Essa seção apresenta todos os requisitos funcionais da aplicação, especificados como casos de uso.**
 
-![](IMAGEM DIAGRAMA DE CASO DE USO)
+![](https://github.com/CarlosBerken/Safebank/blob/main/images/Diagrama.PNG)
 
 ## 7 REFERÊNCIAS
 
