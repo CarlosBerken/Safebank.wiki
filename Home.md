@@ -109,40 +109,42 @@ Esta seção tem por objetivo documentar o projeto referente ao Projeto de Concl
 
 **Esta seção apresenta as necessidades, características ou funcionalidades esperadas nos processos que são atendidos pelo software proposto.**
 
-| [RF01] O sistema deve permitir o cadastro da vítima com os campos: nome, nome social, CPF, sexo, endereço, telefone, e-mail, confirmação de e-mail, senha e confirmação de senha; |        |           |     |            |     |           |
+**Esta seção apresenta as necessidades, características ou funcionalidades esperadas nos processos que são atendidos pelo software proposto.**
+
+| [RF1] O sistema deve permitir o cadastro de novos usuarios;  |        |           |     |            |     |           |
 | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------ | --------- | --- | ---------- | --- | --------- |
 | Prioridade:                                                                                                                                                                       |        | Essencial |     | Importante |     | Desejável |
-| Ator(es):                                                                                                                                                                         | Vítima |           |     |            |     |           |
+| Ator(es):                                                                                                                                                                         | Usuario |      x     |     |            |     |           |
 
-| [RF02] O sistema deve exibir os termos e condições de uso para aceite ou não da vítima; |        |           |     |            |     |           |
+| [RF2] O sistema deve exibir os termos e condições de uso para o uso do APP ; |        |           |     |            |     |           |
 | --------------------------------------------------------------------------------------- | ------ | --------- | --- | ---------- | --- | --------- |
 | Prioridade:                                                                             |        | Essencial |     | Importante |     | Desejável |
-| Ator(es):                                                                               | Vítima |           |     |            |     |           |
+| Ator(es):                                                                               |Usuario |    x       |     |            |     |           |
 
-| [RF03] O sistema deve enviar uma mensagem de texto para confirmação de cadastro; |        |           |     |            |     |           |
+| [RF3] O sistema deve enviar um token nas mensagens de texto para confirmação de cadastro; |        |           |     |            |     |           |
 | -------------------------------------------------------------------------------- | ------ | --------- | --- | ---------- | --- | --------- |
 | Prioridade:                                                                      |        | Essencial |     | Importante |     | Desejável |
-| Ator(es):                                                                        | Vítima |           |     |            |     |           |
+| Ator(es):                                                                        | Usuario |           |     |      x      |     |           |
 
-| [RF04] O sistema deve permitir o envio da notificação da vítima em perigo à polícia; |        |           |     |            |     |           |
+| [RF4] O sistema deve permitir A geração de senhas novas e a aleatorieadade da mesma; |        |           |     |            |     |           |
 | ------------------------------------------------------------------------------------ | ------ | --------- | --- | ---------- | --- | --------- |
 | Prioridade:                                                                          |        | Essencial |     | Importante |     | Desejável |
-| Ator(es):                                                                            | Vítima |           |     |            |     |           |
+| Ator(es):                                                                            | Usuario |      x     |     |            |     |           |
 
-| [RF05] O sistema deve permitir a notificação da vítima em perigo à polícia; |         |           |     |            |     |           |
+| [RF5] O sistema deve permitir a importacação de senhas ja criadas pelo usuario; |         |           |     |            |     |           |
 | --------------------------------------------------------------------------- | ------- | --------- | --- | ---------- | --- | --------- |
 | Prioridade:                                                                 |         | Essencial |     | Importante |     | Desejável |
-| Ator(es):                                                                   | Polícia |           |     |            |     |           |
+| Ator(es):                                                                   | Usuario |     x      |     |            |     |           |
 
-| [RF06] O sistema deve permitir a identificação da localização da vítima; |         |           |     |            |     |           |
+| [RF6] O sistema deve permitir a gestão e a alteração de senhas criadas dentro do app  ; |         |           |     |            |     |           |
 | ------------------------------------------------------------------------ | ------- | --------- | --- | ---------- | --- | --------- |
 | Prioridade:                                                              |         | Essencial |     | Importante |     | Desejável |
-| Ator(es):                                                                | Polícia |           |     |            |     |           |
+| Ator(es):                                                                | Usuario |           |     |       x     |     |           |
 
-| [RF07] O sistema deve permitir que a polícia acesso os dados de cadastro das vítimas; |         |           |     |            |     |           |
+| [RF7] O sistema deve não permitir a alteração da senha mestra ; |         |           |     |            |     |           |
 | ------------------------------------------------------------------------------------- | ------- | --------- | --- | ---------- | --- | --------- |
 | Prioridade:                                                                           |         | Essencial |     | Importante |     | Desejável |
-| Ator(es):                                                                             | Polícia |           |     |            |     |           |
+| Ator(es):                                                                             | Usuario |      x     |     |            |     |           |
 
 ### 5.3 REQUISITOS NÃO FUNCIONAIS
 
