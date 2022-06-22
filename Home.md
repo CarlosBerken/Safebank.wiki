@@ -192,12 +192,9 @@ Esta seção tem por objetivo documentar o projeto referente ao Projeto de Concl
 
 **Essa seção apresenta todos os requisitos funcionais da aplicação, especificados como casos de uso.**
 
-![](https://github.com/LucasAguiarr/elas-expo/blob/main/src/assets/images/diagrama_uso.png)
+![](IMAGEM DIAGRAMA DE CASO DE USO)
 
 ## 7 REFERÊNCIAS
 
 _Material de apoio das aulas_
 
-[DevMidia](https://www.devmedia.com.br/atividades-basicas-ao-processo-de-desenvolvimento-de-software/5413)
-
-[Crianca.mppr](http://crianca.mppr.mp.br/2020/03/233/ESTATISTICAS-Estupro-bate-recorde-e-maioria-das-vitimas-sao-meninas-de-ate-13-anos.html#:~:text=Foram%2066%20mil%20v%C3%ADtimas%20de,meninas%20de%20at%C3%A9%2013%20anos.)
