@@ -111,40 +111,40 @@ Esta seção tem por objetivo documentar o projeto referente ao Projeto de Concl
 
 **Esta seção apresenta as necessidades, características ou funcionalidades esperadas nos processos que são atendidos pelo software proposto.**
 
-| [RF1] O sistema deve permitir o cadastro de novos usuarios;  |        |           |     |            |     |           |
+| [RF1] O sistema deve permitir o cadastro de novos usuários;  |        |           |     |            |     |           |
 | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------ | --------- | --- | ---------- | --- | --------- |
 | Prioridade:                                                                                                                                                                       |        | Essencial |     | Importante |     | Desejável |
-| Ator(es):                                                                                                                                                                         | Usuario |      x     |     |            |     |           |
+| Ator(es):                                                                                                                                                                         | Usuário |      x     |     |            |     |           |
 
 | [RF2] O sistema deve exibir os termos e condições de uso para o uso do APP ; |        |           |     |            |     |           |
 | --------------------------------------------------------------------------------------- | ------ | --------- | --- | ---------- | --- | --------- |
 | Prioridade:                                                                             |        | Essencial |     | Importante |     | Desejável |
-| Ator(es):                                                                               |Usuario |    x       |     |            |     |           |
+| Ator(es):                                                                               |Usuário |    x       |     |            |     |           |
 
 | [RF3] O sistema deve enviar um token nas mensagens de texto para confirmação de cadastro; |        |           |     |            |     |           |
 | -------------------------------------------------------------------------------- | ------ | --------- | --- | ---------- | --- | --------- |
 | Prioridade:                                                                      |        | Essencial |     | Importante |     | Desejável |
-| Ator(es):                                                                        | Usuario |           |     |      x      |     |           |
+| Ator(es):                                                                        | Usuário |           |     |      x      |     |           |
 
-| [RF4] O sistema deve permitir A geração de senhas novas e a aleatorieadade da mesma; |        |           |     |            |     |           |
+| [RF4] O sistema deve permitir A geração de senhas novas e a aleatoriedade da mesma; |        |           |     |            |     |           |
 | ------------------------------------------------------------------------------------ | ------ | --------- | --- | ---------- | --- | --------- |
 | Prioridade:                                                                          |        | Essencial |     | Importante |     | Desejável |
-| Ator(es):                                                                            | Usuario |      x     |     |            |     |           |
+| Ator(es):                                                                            | Usuário |      x     |     |            |     |           |
 
-| [RF5] O sistema deve permitir a importacação de senhas ja criadas pelo usuario; |         |           |     |            |     |           |
+| [RF5] O sistema deve permitir a importação de senhas já criadas pelo usuário; |         |           |     |            |     |           |
 | --------------------------------------------------------------------------- | ------- | --------- | --- | ---------- | --- | --------- |
 | Prioridade:                                                                 |         | Essencial |     | Importante |     | Desejável |
-| Ator(es):                                                                   | Usuario |     x      |     |            |     |           |
+| Ator(es):                                                                   | Usuário |     x      |     |            |     |           |
 
 | [RF6] O sistema deve permitir a gestão e a alteração de senhas criadas dentro do app  ; |         |           |     |            |     |           |
 | ------------------------------------------------------------------------ | ------- | --------- | --- | ---------- | --- | --------- |
 | Prioridade:                                                              |         | Essencial |     | Importante |     | Desejável |
-| Ator(es):                                                                | Usuario |           |     |       x     |     |           |
+| Ator(es):                                                                | Usuário |           |     |       x     |     |           |
 
 | [RF7] O sistema deve não permitir a alteração da senha mestra ; |         |           |     |            |     |           |
 | ------------------------------------------------------------------------------------- | ------- | --------- | --- | ---------- | --- | --------- |
 | Prioridade:                                                                           |         | Essencial |     | Importante |     | Desejável |
-| Ator(es):                                                                             | Usuario |      x     |     |            |     |           |
+| Ator(es):                                                                             | Usuário |      x     |     |            |     |           |
 
 ### 5.3 REQUISITOS NÃO FUNCIONAIS
 
@@ -179,30 +179,25 @@ Esta seção tem por objetivo documentar o projeto referente ao Projeto de Concl
 
 **Esta seção apresenta as regras de negócio, que são declarações que definem ou restringem algum aspecto do negócio e que podem ser implementadas por um sistema computacional.**
 
-| [RN01] A vítima deve se cadastrar previamente no APP; |     |           |     |            |     |           |
+| [RN1] O Usuário deve efetuar o cadastro previamente no APP; |     |           |     |            |     |           |
 | ----------------------------------------------------- | --- | --------- | --- | ---------- | --- | --------- |
 | Prioridade:                                           |     | Essencial |     | Importante |     | Desejável |
-| Casos de uso associados:                              |     |           |     |            |     |           |
+| Casos associados:                              |     |           |     |    x        |     |           |
 
-| [RN02] O sistema deve enviar um código de validação para a vítima através de mensagem de texto; |                                                                                                                                                                    |           |     |            |     |           |
+| [RN2] O sistema deve enviar um código de validação para o email do usuário; |                                                                                                                                                                    |           |     |            |     |           |
 | ----------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------ | --------- | --- | ---------- | --- | --------- |
 | Prioridade:                                                                                     |                                                                                                                                                                    | Essencial |     | Importante |     | Desejável |
-| Casos de uso associados:                                                                        | RF04 - O sistema deve enviar uma mensagem de texto para confirmação de cadastro; RNF03 - O sistema deve enviar uma mensagem de texto para confirmação de cadastro; |           |     |            |     |           |
+| Casos de uso associados:                                                                        | RF3-  O sistema deve enviar um token nas mensagens de texto para confirmação de cadastro; |           |     |            |     |           |
 
-| [RN03] sistema só completará o cadastro se o campo do código de validação for o mesmo código enviado à vítima através de mensagem de texto; |                                                                                                                                                                    |           |     |            |     |           |
+| [RN3] sistema só completará o cadastro se o campo do código de validação for o mesmo código enviado ao email do Usuário; |                                                                                                                                                                    |           |     |            |     |           |
 | ------------------------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------ | --------- | --- | ---------- | --- | --------- |
 | Prioridade:                                                                                                                                 |                                                                                                                                                                    | Essencial |     | Importante |     | Desejável |
-| Casos de uso associados:                                                                                                                    | RF04 - O sistema deve enviar uma mensagem de texto para confirmação de cadastro; RNF03 - O sistema deve enviar uma mensagem de texto para confirmação de cadastro; |           |     |            |     |           |
+| Casos de uso associados:                                                                                                                    |  |           |     |            |     |           |
 
-| [RN04] O sistema só será liberado caso a vítima aceite os Termos e condições de uso; |                                                                                         |           |     |            |     |           |
+| [RN4] O sistema só será liberado caso o Usuário aceite os Termos e condições de uso; |                                                                                         |           |     |            |     |           |
 | ------------------------------------------------------------------------------------ | --------------------------------------------------------------------------------------- | --------- | --- | ---------- | --- | --------- |
 | Prioridade:                                                                          |                                                                                         | Essencial |     | Importante |     | Desejável |
-| Casos de uso associados:                                                             | [RF03] O sistema deve exibir os termos e condições de uso para aceite ou não da vítima; |           |     |            |     |           |
-
-| [RN05] O sistema deve permitir acesso dos dados da vítima através da API para a polícia; |                                                                                       |           |     |            |     |           |
-| ---------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------- | --------- | --- | ---------- | --- | --------- |
-| Prioridade:                                                                              |                                                                                       | Essencial |     | Importante |     | Desejável |
-| Casos de uso associados:                                                                 | [RF08] O sistema deve permitir que a polícia acesso os dados de cadastro das vítimas; |           |     |            |     |           |
+| Casos de uso associados:                                                             | [RF2] O sistema deve exibir os termos e condições de uso para o uso do APP; |           |     |            |     |           |
 
 ## 6. DIAGRAMA DE CASO DE USO
 
