@@ -150,10 +150,6 @@ Esta seção tem por objetivo documentar o projeto referente ao Projeto de Concl
 
 **Nesta seção, estão especificados os requisitos não funcionais ou atributos de qualidade que não estão diretamente relacionados à funcionalidade de um sistema.**
 
-### 5.3 REQUISITOS NÃO FUNCIONAIS
-
-**Nesta seção, estão especificados os requisitos não funcionais ou atributos de qualidade que não estão diretamente relacionados à funcionalidade de um sistema.**
-
 | [RNF01] O sistema deve permitir a autenticação dos usúarios; |     |           |     |            |     |           |
 | ---------------------------------------------------- | --- | --------- | --- | ---------- | --- | --------- |
 | Prioridade:                                          |     | Essencial |     | Importante |     | Desejável |
